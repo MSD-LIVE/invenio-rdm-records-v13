@@ -64,7 +64,6 @@ target/
 
 # Editors
 *.sublime-*
-.vscode/
 *.DS_Store
 
 # pipenv
